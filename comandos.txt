@@ -1,0 +1,36 @@
+# Comandos Úteis
+
+# Instalar dependências
+npm install
+
+# Iniciar servidor de desenvolvimento
+npm run dev
+
+# Criar build de produção
+npm run build
+
+# Visualizar build de produção
+npm run preview
+
+# Verificar erros de linting
+npm run lint
+
+# Limpar cache do Vite
+rm -rf node_modules/.vite
+
+# Reinstalar dependências do zero
+rm -rf node_modules package-lock.json
+npm install
+
+# Atualizar dependências
+npm update
+
+# Verificar versões das dependências
+npm list --depth=0
+
+# Rodar testes (se configurados)
+npm test
+
+# Publicar no Firebase Hosting
+firebase deploy
+
